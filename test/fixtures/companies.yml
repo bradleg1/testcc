@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  corporate_group: one
+  name: MyString
+  slug: MyString
+  active: false
+  settings: MyText
+
+two:
+  corporate_group: two
+  name: MyString
+  slug: MyString
+  active: false
+  settings: MyText
